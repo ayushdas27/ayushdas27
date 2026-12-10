@@ -15,7 +15,14 @@
 | [**LUNAR ALIGN**](https://github.com/ayushdas27/lunar-align) | Feature-based multi-sensor lunar image registration using SIFT/RootSIFT, Lowe-ratio matching, RANSAC and homography estimation | Spatial AI + Space Tech |
 | [**Crop Health Monitoring System**](https://github.com/ayushdas27/crop-health-monitor) | Satellite crop monitoring with Sentinel-2 data, NDVI/NDRE analytics, cadastral mapping and multi-temporal stress detection | Remote Sensing + AgriTech |
 
-<img src="./assets/id-dashboard.svg?v=8" width="100%" alt="AYUSH DAS's builder ID and public dashboard. Snapshot: October 2026." />
+<!-- LeetCode & Animated Profile Card Section -->
+<div align="center">
+  <a href="https://leetcode.com/u/ayushdas27/" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <img src="./assets/id-dashboard.svg?v=9" alt="Animated Developer Profile &amp; LeetCode Stats (@ayushdas27)" width="100%" />
+    </picture>
+  </a>
+</div>
 
 <table>
   <tr>
