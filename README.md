@@ -19,7 +19,7 @@
 <div align="center">
   <a href="https://leetcode.com/u/ayushdas27/" target="_blank" rel="noopener noreferrer">
     <picture>
-      <img src="./assets/id-dashboard.svg?v=10" alt="Animated Developer Profile &amp; LeetCode Stats (@ayushdas27)" width="100%" />
+      <img src="./assets/id-dashboard.svg?v=11" alt="Animated Developer Profile &amp; LeetCode Stats (@ayushdas27)" width="100%" />
     </picture>
   </a>
 </div>
