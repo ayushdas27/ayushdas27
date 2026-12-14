@@ -32,8 +32,8 @@
     <td width="58%" valign="middle">
       <img src="./assets/connect-right-header.svg?v=1" width="100%" alt="Build Something Great" />
       <br/>
-      <a href="https://www.linkedin.com/in/ayushdasofficial27112007" target="_blank">
-        <img src="./assets/connect-linkedin.svg?v=1" width="100%" alt="LinkedIn · in/ayushdasofficial27112007" />
+      <a href="https://www.linkedin.com/in/ayushdas27/" target="_blank">
+        <img src="./assets/connect-linkedin.svg?v=1" width="100%" alt="LinkedIn · in/ayushdas27" />
       </a>
        <br/>
       <a href="https://www.instagram.com/yu.shhh_/" target="_blank">
